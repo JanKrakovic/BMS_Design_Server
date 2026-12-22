@@ -1,0 +1,10 @@
+{
+ "servers":[{"id":"SXWASP3XX10001","name":"AS-P-3"},{"id":"SXWASPL3X10001","name":"AS-P-3-L"}],
+ "modules":[
+  {"id":"SXWDI16XX10001","name":"DI 16","di":16,"ui":0,"do":0,"ao":0,"power":2},
+  {"id":"SXWUI16XX10001","name":"UI 16","di":0,"ui":16,"do":0,"ao":0,"power":3},
+  {"id":"SXWDOA12X10001","name":"DO 12","di":0,"ui":0,"do":12,"ao":0,"power":4},
+  {"id":"SXWAOV8XX10001","name":"AO 8","di":0,"ui":0,"do":0,"ao":8,"power":3},
+  {"id":"SXWUI8D0X10001","name":"UI 8 / DO 4","di":0,"ui":8,"do":4,"ao":0,"power":3}
+ ]
+}

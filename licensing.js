@@ -1,0 +1,1 @@
+export function calculateLicenses(totalAS,totalIntegrated,config){const r=config.rules;const es=totalAS>r.enterpriseServerStartsAboveAS?Math.ceil(totalAS/r.asPerEnterpriseServer):0;return {es,ec:es>r.enterpriseCentralStartsAboveES?r.enterpriseCentralQuantity:0,connected:Math.ceil(totalIntegrated/r.integratedDevicesPerLicense)}}

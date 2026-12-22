@@ -1,0 +1,9 @@
+{
+ "tiers":{
+  "Essential":{"as":"ESWC00AST1000T","es":"ESWC00EST1000T","ec":"ESWC00ECT1000T"},
+  "Advanced":{"as":"ESWC00AST2000T","es":"ESWC00EST2000T","ec":"ESWC00ECT2000T"},
+  "Advanced Plus":{"as":"ESWC00AST3000T","es":"ESWC00EST3000T","ec":"ESWC00ECT3000T"}
+ },
+ "connectedDevicesReference":"ESWC00CD10000T",
+ "rules":{"enterpriseServerStartsAboveAS":1,"asPerEnterpriseServer":250,"enterpriseCentralStartsAboveES":1,"enterpriseCentralQuantity":1,"integratedDevicesPerLicense":10}
+}
